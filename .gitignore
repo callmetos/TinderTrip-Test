@@ -34,6 +34,10 @@ Thumbs.db
 test_credentials.txt
 *.secret
 
+# API Specifications
+API_NEW.json
+API_SPEC.json
+
 # Logs
 *.log
 logs/
